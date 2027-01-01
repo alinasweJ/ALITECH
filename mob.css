@@ -1,0 +1,15 @@
+:root{--m-bg:#041024;--m-text:#fff;--m-muted:#9aa5bd;--m-line:#ffffff1f}html.light-mode{--m-bg:#fff;--m-text:#0c1226;--m-muted:#5b647a;--m-line:#e3e7f0}
+.tabbar{display:none}
+@media(max-width:760px){
+.tabbar{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:950;background:var(--m-bg);border-top:1px solid var(--m-line);padding-bottom:env(safe-area-inset-bottom)}
+.tabbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:62px;color:var(--m-muted);text-decoration:none;font:600 11px/1.2 Poppins,system-ui,sans-serif}.tabbar i{font-size:18px}.tabbar a.on{color:#00a8ff}.tabbar a.on i{color:#00c8ff}
+body{padding-bottom:calc(62px + env(safe-area-inset-bottom))!important}
+.wa,.home-wa{bottom:calc(76px + env(safe-area-inset-bottom))!important}.back-to-top{bottom:calc(144px + env(safe-area-inset-bottom))!important;right:18px!important}}
+/* phone side menu: same links, cleaner look */
+.mobile-sidebar{border-radius:24px 0 0 24px;overflow:hidden}
+.mobile-sidebar .sidebar-nav li{border:0!important;margin:2px 0}
+.mobile-sidebar .sidebar-nav li a{display:flex!important;justify-content:flex-start!important;align-items:center;gap:14px;min-height:50px;padding:0 12px!important;border:0!important;border-radius:14px;font-weight:600}
+.mobile-sidebar .sidebar-nav li a>i{width:36px;height:36px;flex:none;border-radius:11px;display:grid;place-items:center;background:#007bff22;color:#00a8ff;font-size:15px}
+.mobile-sidebar .sidebar-nav li a.on{background:linear-gradient(90deg,#007bff,#00b4ff);color:#fff!important}.mobile-sidebar .sidebar-nav li a.on>i{background:#ffffff2e;color:#fff}
+.mobile-sidebar .sidebar-section-label{letter-spacing:2px;opacity:.7;margin-top:10px}
+.home-wa{position:fixed;right:16px;bottom:20px;z-index:900;width:56px;height:56px;border-radius:50%;background:#25d366;color:#fff!important;display:grid;place-items:center;font-size:30px;text-decoration:none;box-shadow:0 8px 24px #0005}.back-to-top{bottom:90px!important}@media(max-width:760px){.home-wa{bottom:calc(76px + env(safe-area-inset-bottom))!important}.back-to-top{bottom:calc(144px + env(safe-area-inset-bottom))!important}}

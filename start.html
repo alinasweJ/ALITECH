@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Start a Project · ALITECH</title><meta name="description" content="Tell ALITECH what you need and get a quote.">
+<script>
+        (function () {
+            try {
+                if (localStorage.getItem('theme') === 'light') {
+                    document.documentElement.classList.add('light-mode');
+                }
+            } catch (e) {}
+        })();
+    </script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="fa/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="mob.css"><link rel="stylesheet" href="fx.css"></head><body>
+<header class="fiverr-header"><div class="container">
+<div class="top-nav"><div class="left-group"><a href="index.html" class="fiverr-logo">ALITECH<span class="dot">.</span></a></div>
+<div class="right-group"><a href="index.html#services">Services</a><a href="work.html">Work</a><a href="about.html">About</a><a href="blog.html">Blog</a><a href="faq.html">FAQ</a><a href="index.html#contact">Contact</a><a href="start.html" class="signin-link start-btn">Start a project</a><button class="nav-theme-toggle" id="themeToggle" role="switch" aria-checked="true" aria-label="Toggle theme" title="Toggle light / dark mode">
+                        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                        </svg>
+                        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+                            <circle cx="12" cy="12" r="4"></circle>
+                            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+                        </svg>
+                    </button>
+<button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button></div></div>
+<nav class="bottom-nav" id="bottomNav"><div class="bottom-nav-scroll" id="bottomNavScroll"><ul class="bottom-nav-list" id="bottomNavList"><li><a href="start.html?service=Website%20Design"><span class="arrow">&gt;&gt;</span> Website Design</a></li><li><a href="start.html?service=Website%20Development"><span class="arrow">&gt;&gt;</span> Website Development</a></li><li><a href="start.html?service=Logo%20Design"><span class="arrow">&gt;&gt;</span> Logo Design</a></li><li><a href="start.html?service=Web%20App"><span class="arrow">&gt;&gt;</span> Web App</a></li><li><a href="start.html?service=Software%20Development"><span class="arrow">&gt;&gt;</span> Software Development</a></li><li><a href="start.html?service=Programming"><span class="arrow">&gt;&gt;</span> Programming</a></li><li><a href="start.html?service=Tech%20%26%20IT%20Solutions"><span class="arrow">&gt;&gt;</span> Tech &amp; IT Solutions</a></li></ul></div>
+<button class="bottom-nav-slide-btn" id="bottomNavSlideBtn" aria-label="Scroll bottom nav"><i class="fas fa-angle-double-right"></i></button></nav>
+</div></header>
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+<aside class="mobile-sidebar" id="mobileSidebar"><div class="sidebar-head"><a href="index.html" class="sidebar-logo">ALITECH<span>.</span></a>
+<button class="sidebar-close" id="closeSidebar" aria-label="Close menu"><i class="fas fa-times"></i></button></div>
+<div class="sidebar-scroll"><div class="sidebar-section-label">Navigation</div><ul class="sidebar-nav"><li><a href="index.html"><i class="fas fa-house"></i>Home</a></li><li><a href="index.html#services"><i class="fas fa-layer-group"></i>Services</a></li><li><a href="work.html"><i class="fas fa-briefcase"></i>Work</a></li><li><a href="about.html"><i class="fas fa-user"></i>About</a></li><li><a href="blog.html"><i class="fas fa-pen-nib"></i>Blog</a></li><li><a href="faq.html"><i class="fas fa-circle-question"></i>FAQ</a></li><li><a href="index.html#contact"><i class="fas fa-envelope"></i>Contact</a></li><li><a href="start.html" class="on"><i class="fas fa-paper-plane"></i>Start a project</a></li></ul>
+<div class="sidebar-section-label">Services</div><ul class="sidebar-nav"><li><a href="start.html?service=Website%20Design" class="sidebar-link"><i class="fas fa-globe"></i>Website Design</a></li><li><a href="start.html?service=Website%20Development" class="sidebar-link"><i class="fas fa-code"></i>Website Development</a></li><li><a href="start.html?service=Logo%20Design" class="sidebar-link"><i class="fas fa-bezier-curve"></i>Logo Design</a></li><li><a href="start.html?service=Web%20App" class="sidebar-link"><i class="fas fa-mobile-screen"></i>Web App</a></li><li><a href="start.html?service=Software%20Development" class="sidebar-link"><i class="fas fa-laptop-code"></i>Software Development</a></li><li><a href="start.html?service=Programming" class="sidebar-link"><i class="fas fa-terminal"></i>Programming</a></li><li><a href="start.html?service=Tech%20%26%20IT%20Solutions" class="sidebar-link"><i class="fas fa-microchip"></i>Tech &amp; IT Solutions</a></li></ul></div>
+<div class="sidebar-foot"><div class="sidebar-socials"><a href="https://wa.me/260760992861" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a><a href="mailto:alitechinnovationszambia@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a></div></div></aside>
+<main class="page"><div class="narrow"><h1>Start a Project</h1><p class="lead">Fill this in, then send it by WhatsApp or email. Press send in the app that opens.</p>
+<form id="q"><label class="field">What do you need?<select id="service"><option>Website Design</option><option>Website Development</option><option>Logo Design</option><option>Web App</option><option>Software Development</option><option>Programming</option><option>Tech &amp; IT Solutions</option><option>Something else</option></select></label>
+<label class="field">When do you need it?<input id="deadline" placeholder="e.g. within 2 weeks"></label>
+<label class="field">Your name<input id="name" required autocomplete="name"></label>
+<label class="field">Your email<input id="email" type="email" required autocomplete="email"></label>
+<label class="field">About your project<textarea id="details" required></textarea></label>
+<div class="cta-row"><button class="btn-main" type="submit" value="wa">Send on WhatsApp</button><button class="btn-ghost" type="submit" value="mail">Send by email</button></div></form></div></main>
+<footer class="site-footer"><div class="container"><div class="footer-grid">
+<div class="footer-brand"><a href="index.html" class="footer-logo">ALITECH<span>.</span></a><p>Innovation drives tomorrow. We build software, design brands, and ship digital products that help businesses grow in the modern age.</p><div class="footer-socials"><a href="https://wa.me/260760992861" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a><a href="mailto:alitechinnovationszambia@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a></div></div>
+<div class="footer-col"><h5>Company</h5><ul><li><a href="about.html">About</a></li><li><a href="work.html">Work</a></li><li><a href="blog.html">Blog</a></li><li><a href="faq.html">FAQ</a></li></ul></div>
+<div class="footer-col"><h5>Services</h5><ul><li><a href="start.html?service=Website%20Design">Website Design</a></li><li><a href="start.html?service=Website%20Development">Website Development</a></li><li><a href="start.html?service=Logo%20Design">Logo Design</a></li><li><a href="start.html?service=Web%20App">Web App</a></li><li><a href="start.html?service=Software%20Development">Software Development</a></li></ul></div>
+<div class="footer-newsletter"><h5>Have a project?</h5><p>Tell us what you need and get a quote.</p><a class="btn-main" href="start.html">Start a project</a></div></div>
+<div class="footer-bottom"><div class="footer-copy">&copy; <script>document.write(new Date().getFullYear())</script> <span>ALITECH</span>. All rights reserved.</div>
+<div class="footer-legal"><a href="privacy.html">Privacy</a><span class="sep">·</span><a href="terms.html">Terms</a><span class="sep">·</span><a href="index.html#contact">Support</a></div></div></div></footer><button class="back-to-top" id="backToTop" aria-label="Click to go to top">
+        <i class="fas fa-arrow-up"></i>
+        <span>Click to go to top</span>
+    </button><script src="main.js"></script><script>const want=new URLSearchParams(location.search).get('service'),sel=document.getElementById('service');
+if([...sel.options].some(o=>o.value===want))sel.value=want;
+document.getElementById('q').addEventListener('submit',e=>{e.preventDefault();
+const v=i=>document.getElementById(i).value.trim();
+const text=`New project request\nService: ${v('service')}\nDeadline: ${v('deadline')||'Flexible'}\nName: ${v('name')}\nEmail: ${v('email')}\n\n${v('details')}`;
+if(e.submitter&&e.submitter.value==='mail')location.href='mailto:alitechinnovationszambia@gmail.com?subject='+encodeURIComponent('Project request: '+v('service'))+'&body='+encodeURIComponent(text);
+else window.open('https://wa.me/260760992861?text='+encodeURIComponent(text),'_blank','noopener');});</script><a class="home-wa" href="https://wa.me/260760992861" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fab fa-whatsapp"></i></a><nav class="tabbar" aria-label="Quick links"><a href="index.html"><i class="fas fa-house"></i>Home</a><a href="index.html#services"><i class="fas fa-layer-group"></i>Services</a><a href="work.html"><i class="fas fa-briefcase"></i>Work</a><a href="about.html"><i class="fas fa-user"></i>About</a><a href="index.html#contact"><i class="fas fa-envelope"></i>Contact</a></nav><script src="fx.js"></script></body></html>
